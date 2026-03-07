@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "469766045928",
+    "project_id": "untitledth3",
+    "storage_bucket": "untitledth3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469766045928:android:4b7a2b2c515242a709c95d",
+        "android_client_info": {
+          "package_name": "com.example.bailamnhom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD11F1_iNsV0m9kQJODVW2vH2J6vTO6Y2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469766045928:android:a07eb4c030aa137109c95d",
+        "android_client_info": {
+          "package_name": "com.example.untitledth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD11F1_iNsV0m9kQJODVW2vH2J6vTO6Y2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
